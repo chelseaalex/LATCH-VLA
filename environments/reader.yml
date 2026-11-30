@@ -1,0 +1,8 @@
+name: latch-vla-reader
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - -r reader.txt

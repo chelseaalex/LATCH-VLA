@@ -1,0 +1,8 @@
+# Install the benchmark's native dependencies separately; these Python pins alone do not install its assets.
+# LIBERO reference simulator stack (CUEVLA only)
+robosuite==1.4.1
+mujoco==2.3.7
+bddl==3.6.0
+easydict==1.13
+gym==0.26.2
+imageio[ffmpeg]

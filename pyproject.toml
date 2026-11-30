@@ -1,0 +1,12 @@
+[project]
+name = "latch-vla"
+version = "0.1.0"
+description = "Binding historical events to closed-loop robot actions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["latch_vla*"]

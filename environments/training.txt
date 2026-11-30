@@ -1,0 +1,5 @@
+# Additional training/data dependencies from the observed source environment.
+datasets==5.0.1
+pyarrow==25.0.1
+pandas==2.3.3
+scipy==1.15.3

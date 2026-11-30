@@ -1,0 +1,27 @@
+{
+  "verification": "public repository revision metadata + recorded tensor hashes; base tensors not downloaded",
+  "models": [
+    {
+      "id": "simplememvla",
+      "repo": "yinchenghust/simplememvla_robomme",
+      "revision": "6bf7204311496b93f12889cad0eaf3fcbddc35e4",
+      "destination": "external/simplememvla",
+      "sha256": {
+        "model.safetensors": "3d0fa9de73353cbd3e0e6c9b798b3747b7126931d42ce3a8cd510be767ffce69"
+      },
+      "url": "https://huggingface.co/yinchenghust/simplememvla_robomme/tree/6bf7204311496b93f12889cad0eaf3fcbddc35e4"
+    },
+    {
+      "id": "videojev",
+      "repo": "ZhuYuhan/VideoJev-4B",
+      "revision": "b614f1a6248ba1f169cd3bec9e4392758b566e5d",
+      "destination": "external/videojev",
+      "sha256": {
+        "model-00001-of-00002.safetensors": "ef2a3182e5b38cb4f7c9b2e4029af6c78ce523c4ac0790633ca849787cb4d1fe",
+        "model-00002-of-00002.safetensors": "2bbe3378ffe51dbeac8628ff03d604a0bce25bf8df95de6040dd969ef39167e6"
+      },
+      "note": "Historical BF16 conversion matching the evaluated release. Current main has different tensor dtypes/hashes.",
+      "url": "https://huggingface.co/ZhuYuhan/VideoJev-4B/tree/b614f1a6248ba1f169cd3bec9e4392758b566e5d"
+    }
+  ]
+}
